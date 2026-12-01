@@ -6,7 +6,7 @@ import { useCart } from "@/lib/cart";
 import { CATEGORIES, FILAMENTS, PRODUCTS, type Category, type Product } from "@/lib/products";
 import { brl, orderMessage, whatsappLink } from "@/lib/whatsapp";
 import { ProductArt } from "./ProductArt";
-import { Reveal } from "./Reveal";
+import { Reveal, TextReveal } from "./Reveal";
 import { WhatsIcon } from "./icons";
 
 export function Catalog() {
@@ -17,7 +17,7 @@ export function Catalog() {
     <section id="produtos" className="bg-offwhite py-20 text-petroleo-950 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <div className="grid gap-6 lg:grid-cols-12 lg:items-end">
-          <div className="lg:col-span-7"><p className="eyebrow text-petroleo-700">Catálogo</p><h2 className="display-lg mt-3">Peças em destaque</h2></div>
+          <div className="lg:col-span-7"><p className="eyebrow text-petroleo-700">Catálogo</p><h2 className="display-lg mt-3"><TextReveal text="Peças em destaque" /></h2></div>
           <p className="text-petroleo-700/75 lg:col-span-5">Toque numa peça para ver cores e detalhes. Preços por unidade, já com frete grátis dentro da cidade.</p>
         </div>
         <div className="mt-10 flex gap-2 overflow-x-auto pb-2" role="group" aria-label="Filtrar por categoria">

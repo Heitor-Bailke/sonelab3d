@@ -3,6 +3,7 @@ import { useCart } from "@/lib/cart";
 import { CITY, whatsappLink } from "@/lib/whatsapp";
 import { PrinterSim } from "./PrinterSim";
 import { BagIcon, Facet, FacetArrow, WhatsIcon } from "./icons";
+import { TextReveal } from "./Reveal";
 
 const NAV = [["produtos", "Produtos"], ["sob-encomenda", "Sob encomenda"], ["como-pedir", "Como pedir"], ["informacoes", "Informações"], ["perguntas", "Perguntas"]] as const;
 
@@ -62,7 +63,13 @@ export function Hero() {
       <div className="mx-auto grid max-w-7xl gap-12 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:py-24">
         <div className="lg:col-span-6 lg:pt-6">
           <p className="eyebrow flex items-center gap-2 text-azul-claro"><Facet className="text-azul-claro" /> Impressão 3D colorida · {CITY}</p>
-          <h1 className="display-xl mt-6">Imprimindo ideias em <span className="text-ouro-300">realidade</span>, camada por camada.</h1>
+          <h1 className="display-xl mt-6">
+            <TextReveal text="Imprimindo ideias em" />
+            {" "}
+            <TextReveal text="realidade," className="text-ouro-300" delay={165} />
+            {" "}
+            <TextReveal text="camada por camada." delay={220} />
+          </h1>
           <p className="mt-6 max-w-lg text-lg text-azul-claro">Chaveiros, articulados, presentes e peças sob medida, impressos aqui em PLA e PETG. Você escolhe, manda no WhatsApp e a gente começa a imprimir.</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href="#produtos" className="inline-flex items-center gap-2 rounded-full bg-ouro-500 px-6 py-3.5 font-semibold text-petroleo-950 transition-transform duration-300 hover:-translate-y-0.5">Ver produtos <FacetArrow /></a>

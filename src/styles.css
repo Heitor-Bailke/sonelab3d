@@ -143,9 +143,17 @@
 @utility eyebrow { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; }
 
 @utility reveal { opacity: 0; transform: translateY(16px); transition: opacity 500ms var(--ease-out), transform 500ms var(--ease-out); &.is-in { opacity: 1; transform: none; } }
+@utility text-reveal-word { display: inline-block; }
+.text-reveal:not(.is-in) .text-reveal-word { opacity: 0; transform: translateY(0.4em); filter: blur(2px); }
+.text-reveal.is-in .text-reveal-word { animation: text-word-reveal 550ms var(--ease-out) both; }
+@keyframes text-word-reveal {
+  to { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
 @keyframes shimmer { to { background-position: -200% 0; } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
   .reveal { opacity: 1; transform: none; }
+  .text-reveal:not(.is-in) .text-reveal-word { opacity: 1; transform: none; filter: none; }
+  .text-reveal.is-in .text-reveal-word { animation-delay: 0ms !important; }
 }

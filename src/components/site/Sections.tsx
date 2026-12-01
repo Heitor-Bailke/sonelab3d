@@ -5,7 +5,7 @@ import { Slider } from "@/components/ui/slider";
 import { FILAMENTS } from "@/lib/products";
 import { CITY, WHATSAPP_DISPLAY, whatsappLink } from "@/lib/whatsapp";
 import { Stepper } from "./Catalog";
-import { Reveal } from "./Reveal";
+import { Reveal, TextReveal } from "./Reveal";
 import { Facet, FacetArrow, WhatsIcon } from "./icons";
 
 const KINDS = ["Chaveiro ou placa", "Miniatura", "Lembrancinha", "Peça de reposição", "Outra ideia"];
@@ -33,7 +33,7 @@ export function CustomOrder() {
     <section id="sob-encomenda" className="bg-petroleo-900 py-20 text-fundo-claro lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <p className="eyebrow text-azul-claro">Sob encomenda</p>
-        <h2 className="display-lg mt-3 max-w-3xl">Não achou? A gente imprime a sua ideia.</h2>
+        <h2 className="display-lg mt-3 max-w-3xl"><TextReveal text="Não achou? A gente imprime a sua ideia." /></h2>
         <div className="mt-6 flex flex-wrap gap-2">{["Chaveiro com nome", "Miniatura de personagem", "Lembrancinha de festa", "Brinde personalizado", "Peça de reposição", "Placa de porta"].map((c) => <span key={c} className="rounded-full border border-aco-400/40 px-3 py-1.5 font-mono text-xs text-azul-claro">{c}</span>)}</div>
         <div className="mt-12 grid gap-10 lg:grid-cols-12">
           <form className="space-y-10 lg:col-span-7" onSubmit={(e) => e.preventDefault()}>
@@ -108,7 +108,7 @@ export function HowTo() {
     <section id="como-pedir" className="bg-offwhite py-20 text-petroleo-950 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <p className="eyebrow text-petroleo-700">Como pedir</p>
-        <h2 className="display-lg mt-3">Do WhatsApp pra sua mão.</h2>
+        <h2 className="display-lg mt-3"><TextReveal text="Do WhatsApp pra sua mão." /></h2>
         <ol className="mt-12 grid gap-px overflow-hidden rounded-[var(--radius)] border border-petroleo-900/10 bg-petroleo-900/10 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map(([t, d], i) => (
             <li key={t} className="bg-white p-6"><Reveal delay={i * 60}>
@@ -127,7 +127,7 @@ export function Info() {
   return (
     <section id="informacoes" className="bg-petroleo-900 py-20 text-fundo-claro lg:py-28">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-12">
-        <div className="lg:col-span-4"><p className="eyebrow text-azul-claro">Informações</p><h2 className="display-lg mt-3">Tudo que você precisa saber.</h2></div>
+        <div className="lg:col-span-4"><p className="eyebrow text-azul-claro">Informações</p><h2 className="display-lg mt-3"><TextReveal text="Tudo que você precisa saber." /></h2></div>
         <div className="grid gap-px overflow-hidden rounded-[var(--radius)] border border-aco-400/25 bg-aco-400/25 sm:grid-cols-2 lg:col-span-8">
           {cards.map(([t, d], i) => <div key={t} className="bg-petroleo-900 p-6"><Reveal delay={(i % 2) * 60}><h3 className="flex items-center gap-2 font-display text-lg font-bold"><Facet className="text-azul-claro" />{t}</h3><p className="mt-2 text-sm text-azul-claro">{d}</p></Reveal></div>)}
         </div>
@@ -142,7 +142,7 @@ export function Faq() {
     <section id="perguntas" className="bg-petroleo-950 py-20 text-fundo-claro lg:py-28">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-12">
         <div className="lg:col-span-4">
-          <p className="eyebrow text-ouro-300">Perguntas</p><h2 className="display-lg mt-3">Antes de pedir.</h2>
+          <p className="eyebrow text-ouro-300">Perguntas</p><h2 className="display-lg mt-3"><TextReveal text="Antes de pedir." /></h2>
           <a href={whatsappLink("Olá, Sonelab3D! Tenho uma dúvida:")} target="_blank" rel="noreferrer" className="mt-8 inline-flex items-center gap-2 rounded-full bg-ouro-500 px-5 py-3 font-semibold text-petroleo-950"><WhatsIcon /> Tirar uma dúvida no WhatsApp</a>
         </div>
         <Accordion type="single" collapsible className="lg:col-span-8">
