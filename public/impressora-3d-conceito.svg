@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="42" x2="990" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101F32"/>
+      <stop offset="1" stop-color="#07111E"/>
+    </linearGradient>
+    <linearGradient id="piece" x1="476" y1="354" x2="626" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9B94F"/>
+      <stop offset=".48" stop-color="#D47C4D"/>
+      <stop offset="1" stop-color="#A84551"/>
+    </linearGradient>
+    <linearGradient id="filament" x1="540" y1="334" x2="540" y2="366" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1BF"/>
+      <stop offset="1" stop-color="#E9B94F"/>
+    </linearGradient>
+    <linearGradient id="bed" x1="358" y1="560" x2="739" y2="624" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#24394D"/>
+      <stop offset="1" stop-color="#15283A"/>
+    </linearGradient>
+    <clipPath id="pieceClip">
+      <path d="M470 574C476 546 488 520 482 491C475 459 455 440 461 411C466 386 489 366 492 350H589C592 366 615 386 620 411C626 440 606 459 599 491C593 520 605 546 611 574C593 585 488 585 470 574Z"/>
+    </clipPath>
+    <filter id="softShadow" x="300" y="126" width="495" height="540" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="1100" height="720" rx="28" fill="url(#background)"/>
+  <rect x="1" y="1" width="1098" height="718" rx="27" stroke="#71859A" stroke-opacity=".22"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <circle cx="45" cy="45" r="5" fill="#E9B94F"/>
+    <text x="60" y="50" fill="#B9C9D7" font-size="12" letter-spacing="2.2">SONELAB3D · IMPRESSÃO EM ANDAMENTO</text>
+    <text x="1055" y="50" fill="#E9B94F" font-size="12" text-anchor="end" letter-spacing="1.6">CONCEITO DE ANIMAÇÃO</text>
+  </g>
+  <path d="M32 73H1068" stroke="#71859A" stroke-opacity=".2"/>
+
+  <g font-family="ui-sans-serif, system-ui, sans-serif">
+    <text x="52" y="132" fill="#F2F4F5" font-size="34" font-weight="750">Uma impressora de verdade,</text>
+    <text x="52" y="174" fill="#E9B94F" font-size="34" font-weight="750">desenhando camada por camada.</text>
+    <text x="52" y="207" fill="#AFC0D0" font-size="15">O bico permanece preso ao carro e deposita o filamento</text>
+    <text x="52" y="230" fill="#AFC0D0" font-size="15">diretamente sobre a camada que está sendo impressa.</text>
+  </g>
+
+  <g opacity=".24" filter="url(#softShadow)">
+    <ellipse cx="541" cy="593" rx="199" ry="33" fill="#000"/>
+  </g>
+
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Estrutura e eixos Z -->
+    <path d="M350 270V558M735 270V558" stroke="#8EA2B3" stroke-width="16"/>
+    <path d="M350 270V558M735 270V558" stroke="#C1CED7" stroke-opacity=".28" stroke-width="3"/>
+    <path d="M333 263H752" stroke="#64798B" stroke-width="22"/>
+    <path d="M333 259H752" stroke="#A8B9C7" stroke-opacity=".45" stroke-width="3"/>
+    <path d="M367 279V548M718 279V548" stroke="#D0DBE2" stroke-opacity=".16" stroke-width="2"/>
+
+    <!-- Cabeçote X preso ao pórtico -->
+    <path d="M392 318H695" stroke="#74899A" stroke-width="13"/>
+    <path d="M392 315H695" stroke="#D0DBE2" stroke-opacity=".3" stroke-width="2"/>
+    <rect x="506" y="286" width="70" height="55" rx="9" fill="#173D52" stroke="#7C94A5" stroke-opacity=".62"/>
+    <rect x="515" y="294" width="52" height="20" rx="4" fill="#26586D"/>
+    <path d="M525 341L557 341L548 366H534L525 341Z" fill="#D6A74C"/>
+    <path d="M534 366H548" stroke="#F8E8B8" stroke-width="2"/>
+
+    <!-- Filamento saindo do bico e tocando a camada ativa -->
+    <path d="M541 366V389" stroke="#8D6335" stroke-opacity=".42" stroke-width="11"/>
+    <path d="M541 366V389" stroke="url(#filament)" stroke-width="5"/>
+    <circle cx="541" cy="391" r="5" fill="#FFF1BF"/>
+
+    <!-- Mesa de impressão -->
+    <path d="M357 557L541 526L729 557L541 598L357 557Z" fill="url(#bed)" stroke="#8195A5" stroke-width="2"/>
+    <path d="M380 557L541 532L704 557M405 568L541 540L678 568M435 579L541 548L649 579" stroke="#587187" stroke-opacity=".72"/>
+    <path d="M418 547L541 585M480 536L541 590M602 536L541 590M663 547L541 585" stroke="#587187" stroke-opacity=".58"/>
+    <path d="M357 557V568L541 610L729 568V557" fill="#132537" stroke="#8195A5" stroke-opacity=".65" stroke-width="2"/>
+
+    <!-- Peça com superfície contínua e linhas de camada -->
+    <path d="M470 574C476 546 488 520 482 491C475 459 455 440 461 411C466 386 489 366 492 350H589C592 366 615 386 620 411C626 440 606 459 599 491C593 520 605 546 611 574C593 585 488 585 470 574Z" fill="url(#piece)" stroke="#F1C66D" stroke-opacity=".8" stroke-width="2"/>
+    <g clip-path="url(#pieceClip)" stroke="#6F3C48" stroke-opacity=".42" stroke-width="2">
+      <path d="M450 379H630M450 386H630M450 393H630M450 400H630M450 407H630M450 414H630M450 421H630M450 428H630M450 435H630M450 442H630M450 449H630M450 456H630M450 463H630M450 470H630M450 477H630M450 484H630M450 491H630M450 498H630M450 505H630M450 512H630M450 519H630M450 526H630M450 533H630M450 540H630M450 547H630M450 554H630M450 561H630M450 568H630M450 575H630"/>
+    </g>
+    <ellipse cx="541" cy="350" rx="49" ry="12" fill="#142436" stroke="#F1C66D" stroke-opacity=".84" stroke-width="2"/>
+    <ellipse cx="541" cy="350" rx="38" ry="7" stroke="#C98457" stroke-opacity=".8"/>
+    <path d="M493 350C503 358 579 358 589 350" stroke="#E9B94F" stroke-width="4"/>
+
+    <!-- Ponte vertical do pórtico ao carro -->
+    <path d="M541 270V286" stroke="#A6B6C2" stroke-width="7"/>
+    <path d="M541 270V286" stroke="#E3E9ED" stroke-opacity=".42" stroke-width="2"/>
+  </g>
+
+  <!-- Anotações do conceito -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
+    <path d="M650 337L600 358" stroke="#E9B94F" stroke-width="1.5"/>
+    <circle cx="600" cy="358" r="3" fill="#E9B94F"/>
+    <rect x="650" y="316" width="168" height="31" rx="15.5" fill="#14283A" stroke="#E9B94F" stroke-opacity=".45"/>
+    <text x="734" y="336" fill="#EAC976" text-anchor="middle" letter-spacing=".7">FILAMENTO NO BICO</text>
+
+    <path d="M430 474L474 477" stroke="#9CB1C2" stroke-width="1.5"/>
+    <circle cx="474" cy="477" r="3" fill="#9CB1C2"/>
+    <rect x="277" y="458" width="153" height="31" rx="15.5" fill="#14283A" stroke="#71879A" stroke-opacity=".5"/>
+    <text x="353.5" y="478" fill="#BDD0DF" text-anchor="middle" letter-spacing=".6">PAREDE CONTÍNUA</text>
+  </g>
+
+  <!-- Painel de progresso -->
+  <path d="M32 641H1068" stroke="#71859A" stroke-opacity=".2"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <text x="53" y="672" fill="#8EA2B3" font-size="11" letter-spacing="1">CAMADA</text>
+    <text x="53" y="699" fill="#F2F4F5" font-size="20" font-weight="700">042 / 096</text>
+    <path d="M230 660V703" stroke="#71859A" stroke-opacity=".2"/>
+    <text x="259" y="672" fill="#8EA2B3" font-size="11" letter-spacing="1">ALTURA</text>
+    <text x="259" y="699" fill="#F2F4F5" font-size="20" font-weight="700">8,40 mm</text>
+    <path d="M434 660V703" stroke="#71859A" stroke-opacity=".2"/>
+    <text x="464" y="672" fill="#8EA2B3" font-size="11" letter-spacing="1">MOVIMENTO</text>
+    <text x="464" y="699" fill="#E9B94F" font-size="16" font-weight="700">BICO + PÓRTICO X/Z</text>
+    <text x="1045" y="680" fill="#B9C9D7" font-size="11" text-anchor="end" letter-spacing="1.2">IMPRIMINDO</text>
+    <rect x="711" y="693" width="334" height="5" rx="2.5" fill="#1D3043"/>
+    <rect x="711" y="693" width="146" height="5" rx="2.5" fill="#E9B94F"/>
+  </g>
+</svg>

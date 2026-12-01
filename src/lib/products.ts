@@ -1,0 +1,26 @@
+export type Category = "Natal" | "Chaveiros" | "Articulados" | "Religiosos" | "Utilitários" | "Brinquedos" | "Sentados" | "Decorações";
+export type Shape = "tree" | "bunny" | "cat" | "saint" | "box" | "vase" | "cube" | "key" | "phone" | "dragon" | "lamp" | "headset";
+export type Product = { id: string; name: string; category: Category; price: number; description: string; features: string[]; material: string; colors: string[]; lead: string; shape: Shape };
+
+export const FILAMENTS: Record<string, string> = {
+  Branco: "#F3F1EC", Preto: "#22262B", Vermelho: "#C8423A", Verde: "#3E8C5A", Azul: "#2F6FB0", Amarelo: "#E7B93C",
+  Laranja: "#E27A36", Rosa: "#E28FA8", Lilás: "#9C86C4", Dourado: "#B8A277", Prata: "#A9B3BA", Turquesa: "#3AA6A0",
+  Marrom: "#7A5638", Bege: "#D9C7A5", "Azul-claro": "#9CC6E0", Vinho: "#7A2F3E", Grafite: "#4B5258", Menta: "#9ED8BF",
+};
+
+export const CATEGORIES: Category[] = ["Natal", "Chaveiros", "Articulados", "Religiosos", "Utilitários", "Brinquedos", "Sentados", "Decorações"];
+
+export const PRODUCTS: Product[] = [
+  { id: "arvore-espiral", name: "Árvore de Natal em espiral", category: "Natal", price: 39.9, shape: "tree", description: "Espiral impressa numa peça só, com estrela no topo. Fica bonita na mesa ou na estante.", features: ["18 cm de altura", "Base estável", "Estrela encaixada"], material: "PLA fosco", colors: ["Verde", "Branco", "Dourado", "Vermelho"], lead: "2 dias ou mais" },
+  { id: "coelho-articulado", name: "Coelho articulado", category: "Articulados", price: 29.9, shape: "bunny", description: "Corpo em gomos que mexem de verdade. Sai da impressora já montado.", features: ["14 cm", "Sem montagem", "Juntas soltas"], material: "PLA", colors: ["Rosa", "Branco", "Lilás", "Menta"], lead: "2 dias ou mais" },
+  { id: "gatinho-articulado", name: "Gatinho articulado", category: "Articulados", price: 27.9, shape: "cat", description: "Gatinho de gomos com cauda que balança. O preferido das crianças no balcão.", features: ["12 cm", "Sem montagem", "Cores misturadas"], material: "PLA", colors: ["Laranja", "Preto", "Branco", "Lilás"], lead: "2 dias ou mais" },
+  { id: "santinho", name: "Santinho de mesa", category: "Religiosos", price: 34.9, shape: "saint", description: "Imagem pequena com acabamento liso, pensada para oratório ou presente.", features: ["10 cm", "Base com nome opcional", "Acabamento fosco"], material: "PLA fosco", colors: ["Branco", "Azul-claro", "Dourado", "Bege"], lead: "3 dias ou mais" },
+  { id: "organizador-mesa", name: "Organizador de mesa", category: "Utilitários", price: 49.9, shape: "box", description: "Três divisórias para canetas, clipes e celular. Feito para a rotina do escritório.", features: ["20 × 10 cm", "3 divisórias", "Pés antiderrapantes"], material: "PETG", colors: ["Grafite", "Branco", "Turquesa", "Preto"], lead: "2 dias ou mais" },
+  { id: "vaso-degrade", name: "Vaso degradê", category: "Decorações", price: 59.9, shape: "vase", description: "Camadas finas que trocam de cor de baixo para cima. Para flor seca ou só decorar.", features: ["16 cm", "Degradê de 3 cores", "Não vai água"], material: "PLA seda", colors: ["Azul", "Turquesa", "Lilás", "Dourado"], lead: "3 dias ou mais" },
+  { id: "cubo-fidget", name: "Cubo fidget", category: "Brinquedos", price: 19.9, shape: "cube", description: "Cubo com botões e engrenagem para ocupar as mãos. Cabe no bolso.", features: ["4 cm", "6 faces diferentes", "Peças fixas"], material: "PLA", colors: ["Amarelo", "Azul", "Vermelho", "Verde"], lead: "2 dias ou mais" },
+  { id: "chaveiro-nome", name: "Chaveiro com nome", category: "Chaveiros", price: 11.9, shape: "key", description: "Seu nome em relevo, em duas cores. Ótimo para lembrancinha.", features: ["Até 10 letras", "Duas cores", "Argola inclusa"], material: "PLA", colors: ["Preto", "Branco", "Rosa", "Azul"], lead: "2 dias ou mais" },
+  { id: "porta-celular", name: "Porta-celular", category: "Utilitários", price: 24.9, shape: "phone", description: "Apoio inclinado para assistir vídeo ou fazer chamada sem segurar.", features: ["Serve em qualquer celular", "Passagem de cabo", "Ângulo de 65°"], material: "PETG", colors: ["Grafite", "Branco", "Menta", "Vinho"], lead: "2 dias ou mais" },
+  { id: "dragao-articulado", name: "Dragão articulado", category: "Sentados", price: 89.9, shape: "dragon", description: "Dragão grande, de escamas articuladas, que fica sentado na estante.", features: ["32 cm aberto", "Asas fixas", "Cores mescladas"], material: "PLA seda", colors: ["Verde", "Vinho", "Dourado", "Preto"], lead: "4 dias ou mais" },
+  { id: "luminaria", name: "Luminária de camadas", category: "Decorações", price: 199.9, shape: "lamp", description: "Cúpula em camadas que deixa a luz passar em listras. Acompanha base com LED.", features: ["24 cm", "LED quente incluso", "Cabo USB"], material: "PLA translúcido", colors: ["Branco", "Bege", "Azul-claro", "Menta"], lead: "5 dias ou mais" },
+  { id: "suporte-headset", name: "Suporte de headset", category: "Utilitários", price: 44.9, shape: "headset", description: "Suporte firme para fone de mesa, com espaço para cabo embaixo.", features: ["26 cm", "Base pesada", "Encaixe de cabo"], material: "PETG", colors: ["Preto", "Grafite", "Branco", "Azul"], lead: "2 dias ou mais" },
+];
