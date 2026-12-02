@@ -21,8 +21,10 @@ export function Header() {
   return (
     <>
       <div className="border-b border-aco-400/15 bg-petroleo-950 text-azul-claro">
-        <div className="mx-auto flex max-w-7xl gap-6 overflow-x-auto px-4 py-2 font-mono text-[11px] tracking-wider whitespace-nowrap sm:justify-between sm:px-6">
-          <span>Frete grátis em {CITY}</span><span>Produção em 2 dias ou mais</span><span>Pague no Pix ou cartão</span>
+        <div className="mx-auto flex max-w-7xl justify-center px-4 py-2 font-mono text-[11px] tracking-wider sm:justify-between sm:px-6">
+          <span>Frete grátis em {CITY}</span>
+          <span className="hidden sm:inline">Produção em 2 dias ou mais</span>
+          <span className="hidden sm:inline">Pague no Pix ou cartão</span>
         </div>
       </div>
       <header className="sticky top-0 z-40 border-b border-aco-400/25 bg-petroleo-900/95 text-fundo-claro backdrop-blur-sm">
@@ -60,8 +62,8 @@ export function Header() {
 export function Hero() {
   return (
     <section id="inicio" className="bg-petroleo-900 text-fundo-claro">
-      <div className="mx-auto grid max-w-7xl gap-12 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:py-24">
-        <div className="lg:col-span-6 lg:pt-6">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-12 lg:gap-12 lg:py-24">
+        <div className="min-w-0 lg:col-span-6 lg:pt-6">
           <p className="eyebrow flex items-center gap-2 text-azul-claro"><Facet className="text-azul-claro" /> Impressão 3D colorida · {CITY}</p>
           <h1 className="display-xl mt-6">
             <TextReveal text="Imprimindo ideias em" />
@@ -81,7 +83,7 @@ export function Hero() {
             ))}
           </dl>
         </div>
-        <div className="lg:col-span-6"><PrinterSim /></div>
+        <div className="min-w-0 lg:col-span-6"><PrinterSim /></div>
       </div>
     </section>
   );

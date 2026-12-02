@@ -179,8 +179,8 @@ export function Footer() {
 
 export function FloatingWhats() {
   return (
-    <a href={whatsappLink("Olá, Sonelab3D! Vim pelo site.")} target="_blank" rel="noreferrer" aria-label="Falar no WhatsApp" className="fixed right-4 bottom-4 z-30 grid size-14 place-items-center rounded-full border border-aco-400/40 bg-petroleo-700 text-fundo-claro shadow-lg transition-transform duration-200 hover:scale-105 sm:right-6 sm:bottom-6">
-      <WhatsIcon className="size-6" />
+    <a href={whatsappLink("Olá, Sonelab3D! Vim pelo site.")} target="_blank" rel="noreferrer" aria-label="Falar no WhatsApp" className="fixed right-6 bottom-6 z-30 hidden size-14 place-items-center rounded-full border border-aco-400/40 bg-petroleo-700 text-fundo-claro shadow-lg transition-transform duration-200 hover:scale-105 sm:grid">
+      <WhatsIcon className="size-5 sm:size-6" />
     </a>
   );
 }
